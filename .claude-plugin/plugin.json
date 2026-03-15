@@ -1,0 +1,9 @@
+{
+  "name": "sclone",
+  "version": "0.1.0",
+  "description": "Open source system selection, evaluation, and configuration — structured workflows for technology assessment, candidate comparison, and deployment preparation",
+  "author": {
+    "name": "SCLONE Project"
+  },
+  "keywords": ["open-source", "technology-selection", "evaluation", "configuration", "deployment-preparation", "governance"]
+}

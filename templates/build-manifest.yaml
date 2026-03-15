@@ -1,0 +1,38 @@
+# Build Manifest — produced by SCLONE at Done Point
+# Schema: ../sprantic-plugin-srun/docs/build-manifest-schema.md
+schema_version: "1.0"
+
+# Origin
+source: sclone
+LINK_ID: ""        # SCLONE LINK-ID (e.g. SC-0042) — traces back to evaluation, branch, config
+repo: ""           # upstream project repo URL
+version: ""        # upstream version tag or commit hash
+
+# SCLONE-specific fields
+license: ""        # SPDX license identifier (e.g. Apache-2.0, MIT)
+upstream: ""       # original upstream repo if forked/mirrored
+
+# Service definitions
+services:
+  - name: ""
+    type: backend  # backend | frontend | worker | database
+    runtime: ""    # base image (e.g. the upstream Docker image)
+    dockerfile: "" # path to Dockerfile (if custom) or empty for upstream image
+    ports: []
+    volumes: []
+    env_vars: []
+    # env_vars example:
+    #   - name: DATABASE_URL
+    #     required: true
+    #     secret: true
+    #   - name: LOG_LEVEL
+    #     required: false
+    #     default: info
+
+# Build requirements (usually empty for OSS — using upstream images)
+build:
+  command: ""
+  output: ""
+
+# Dependencies on other services
+depends_on: []     # e.g. [keycloak, postgres, caddy]

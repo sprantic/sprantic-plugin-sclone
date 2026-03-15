@@ -1,0 +1,28 @@
+# Evaluation Matrix — produced by /sclone:evaluate
+# Scores candidates against technology-selection-principles.md
+
+link_id: ""
+requirement: ""    # what the user needs (e.g. "wiki system", "monitoring")
+evaluated_at: ""   # ISO date
+
+candidates:
+  - name: ""
+    repo: ""
+    version: ""
+    license: ""
+    scores:
+      open_source: null       # true/false + license name
+      open_standards: null    # true/false + which standards
+      automated_deploy: null  # true/false + Docker image available?
+      git_based_config: null  # true/false + config format
+      stack_fit: null         # true/false + details
+      tf_provider: null       # true/false + official/community/none
+      api_first: null         # true/false + API coverage
+      oidc_compatible: null   # true/false + native/proxy/none
+    total_score: 0            # out of 8
+    sandbox_available: false  # can we spin up a quick sandbox?
+    sandbox_instructions: ""  # how to set up sandbox (docker run, etc.)
+    notes: ""
+
+recommendation: ""           # which candidate and why
+alternatives_considered: []   # brief notes on why others were less suitable

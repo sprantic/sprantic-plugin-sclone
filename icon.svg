@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- Background with rounded rectangle border -->
+  <rect x="4" y="4" width="184" height="184" rx="20" ry="20" fill="#F0EDE6" stroke="#2AABAB" stroke-width="4"/>
+
+  <!-- Package/box base - open top box -->
+  <path d="M 45 105 L 45 145 Q 45 150 50 150 L 142 150 Q 147 150 147 145 L 147 105"
+        fill="none" stroke="#1B7F7F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box left flap -->
+  <path d="M 45 105 L 70 90"
+        fill="none" stroke="#1B7F7F" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Box right flap -->
+  <path d="M 147 105 L 122 90"
+        fill="none" stroke="#1B7F7F" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Arrow pointing down into box -->
+  <line x1="96" y1="38" x2="96" y2="100" stroke="#2AABAB" stroke-width="7" stroke-linecap="round"/>
+  <polyline points="74,78 96,100 118,78" fill="none" stroke="#2AABAB" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small checkmark circle at bottom of box -->
+  <circle cx="96" cy="132" r="12" fill="#2AABAB"/>
+  <polyline points="89,132 94,137 104,127" fill="none" stroke="#F0EDE6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

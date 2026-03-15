@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "phase": "IDLE",
+  "project_prefix": "",
+  "link_counter": 0,
+  "link_id": "--",
+  "branch": "",
+  "workflow": "full",
+  "candidates": [],
+  "selected_system": "",
+  "gates": {},
+  "quality_gates": {}
+}
